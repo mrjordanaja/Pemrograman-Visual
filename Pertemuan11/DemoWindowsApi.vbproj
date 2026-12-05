@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <RootNamespace>DemoWindowsApi</RootNamespace>
+    <StartupObject>Sub Main</StartupObject>
+    <OptionStrict>On</OptionStrict>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionInfer>On</OptionInfer>
+    <Authors>Jordan Immanuel Munthe</Authors>
+    <Company>231712110</Company>
+    <Description>DemoWindowsApi - Jordan Immanuel Munthe (231712110)</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Data" />
+  </ItemGroup>
+</Project>

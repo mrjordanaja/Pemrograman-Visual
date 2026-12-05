@@ -1,0 +1,6 @@
+D:\TUGAS 2026 sems 7\Pemrograman visual\Pertemuan4-Struktur-Perulangan\Pertemuan4-Struktur-Perulangan\obj\Debug\net10.0-windows\Pertemuan4_Struktur_Perulangan.FrmPerulangan.resources
+D:\TUGAS 2026 sems 7\Pemrograman visual\Pertemuan4-Struktur-Perulangan\Pertemuan4-Struktur-Perulangan\obj\Debug\net10.0-windows\Pertemuan4-Struktur-Perulangan.vbproj.GenerateResource.cache
+D:\TUGAS 2026 sems 7\Pemrograman visual\Pertemuan4-Struktur-Perulangan\Pertemuan4-Struktur-Perulangan\obj\Debug\net10.0-windows\Pertemuan4-Struktur-Perulangan.GeneratedMSBuildEditorConfig.editorconfig
+D:\TUGAS 2026 sems 7\Pemrograman visual\Pertemuan4-Struktur-Perulangan\Pertemuan4-Struktur-Perulangan\obj\Debug\net10.0-windows\Pertemuan4-Struktur-Perulangan.AssemblyInfoInputs.cache
+D:\TUGAS 2026 sems 7\Pemrograman visual\Pertemuan4-Struktur-Perulangan\Pertemuan4-Struktur-Perulangan\obj\Debug\net10.0-windows\Pertemuan4-Struktur-Perulangan.AssemblyInfo.vb
+D:\TUGAS 2026 sems 7\Pemrograman visual\Pertemuan4-Struktur-Perulangan\Pertemuan4-Struktur-Perulangan\obj\Debug\net10.0-windows\Pertemuan4-Struktur-Perulangan.vbproj.CoreCompileInputs.cache

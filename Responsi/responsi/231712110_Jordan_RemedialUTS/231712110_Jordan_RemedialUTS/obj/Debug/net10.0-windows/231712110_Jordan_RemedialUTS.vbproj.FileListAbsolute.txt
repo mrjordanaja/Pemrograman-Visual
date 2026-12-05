@@ -1,0 +1,17 @@
+C:\Users\mrjor\source\repos\231712110_Jordan_RemedialUTS\231712110_Jordan_RemedialUTS\obj\Debug\net10.0-windows\_231712110_Jordan_RemedialUTS.FrmPeminjamanAlat.resources
+C:\Users\mrjor\source\repos\231712110_Jordan_RemedialUTS\231712110_Jordan_RemedialUTS\obj\Debug\net10.0-windows\231712110_Jordan_RemedialUTS.vbproj.GenerateResource.cache
+C:\Users\mrjor\source\repos\231712110_Jordan_RemedialUTS\231712110_Jordan_RemedialUTS\obj\Debug\net10.0-windows\231712110_Jordan_RemedialUTS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mrjor\source\repos\231712110_Jordan_RemedialUTS\231712110_Jordan_RemedialUTS\obj\Debug\net10.0-windows\231712110_Jordan_RemedialUTS.AssemblyInfoInputs.cache
+C:\Users\mrjor\source\repos\231712110_Jordan_RemedialUTS\231712110_Jordan_RemedialUTS\obj\Debug\net10.0-windows\231712110_Jordan_RemedialUTS.AssemblyInfo.vb
+C:\Users\mrjor\source\repos\231712110_Jordan_RemedialUTS\231712110_Jordan_RemedialUTS\obj\Debug\net10.0-windows\231712110_Jordan_RemedialUTS.vbproj.CoreCompileInputs.cache
+C:\Users\mrjor\source\repos\231712110_Jordan_RemedialUTS\231712110_Jordan_RemedialUTS\bin\Debug\net10.0-windows\231712110_Jordan_RemedialUTS.exe
+C:\Users\mrjor\source\repos\231712110_Jordan_RemedialUTS\231712110_Jordan_RemedialUTS\bin\Debug\net10.0-windows\231712110_Jordan_RemedialUTS.deps.json
+C:\Users\mrjor\source\repos\231712110_Jordan_RemedialUTS\231712110_Jordan_RemedialUTS\bin\Debug\net10.0-windows\231712110_Jordan_RemedialUTS.runtimeconfig.json
+C:\Users\mrjor\source\repos\231712110_Jordan_RemedialUTS\231712110_Jordan_RemedialUTS\bin\Debug\net10.0-windows\231712110_Jordan_RemedialUTS.dll
+C:\Users\mrjor\source\repos\231712110_Jordan_RemedialUTS\231712110_Jordan_RemedialUTS\bin\Debug\net10.0-windows\231712110_Jordan_RemedialUTS.pdb
+C:\Users\mrjor\source\repos\231712110_Jordan_RemedialUTS\231712110_Jordan_RemedialUTS\obj\Debug\net10.0-windows\231712110_Jordan_RemedialUTS.dll
+C:\Users\mrjor\source\repos\231712110_Jordan_RemedialUTS\231712110_Jordan_RemedialUTS\obj\Debug\net10.0-windows\refint\231712110_Jordan_RemedialUTS.dll
+C:\Users\mrjor\source\repos\231712110_Jordan_RemedialUTS\231712110_Jordan_RemedialUTS\obj\Debug\net10.0-windows\231712110_Jordan_RemedialUTS.pdb
+C:\Users\mrjor\source\repos\231712110_Jordan_RemedialUTS\231712110_Jordan_RemedialUTS\obj\Debug\net10.0-windows\231712110_Jordan_RemedialUTS.genruntimeconfig.cache
+C:\Users\mrjor\source\repos\231712110_Jordan_RemedialUTS\231712110_Jordan_RemedialUTS\obj\Debug\net10.0-windows\ref\231712110_Jordan_RemedialUTS.dll
+C:\Users\mrjor\source\repos\231712110_Jordan_RemedialUTS\231712110_Jordan_RemedialUTS\obj\Debug\net10.0-windows\23171211.BE327BDD.Up2Date
